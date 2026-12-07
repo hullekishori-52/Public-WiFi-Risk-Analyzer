@@ -56,7 +56,7 @@ Public-WiFi-Security-Analyzer/
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/hullekishori-52/Public-WiFi-Security-Risk-Analyzer.git
+   git clone https://github.com/hullekishori-52/Public-WiFi-Risk-Analyzer.git
    ```
 
 2. Open the project in Android Studio.
